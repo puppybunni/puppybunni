@@ -21,7 +21,7 @@
 <div align="center">
 
 <details>
-<summary><i><b>B4yint</b></i></summary>
+<summary><i><b>b4yint</b></i></summary>
 
 <div align="center">
 
@@ -33,7 +33,14 @@
 <p align="center">$${\color{#aa0800}\textbf{do not think that i dont like talking or anything offensive to you}}$$
 <p align="center">$${\color{#000000}\textbf{interact with extra care/iwec thank you}}$$
 <p align="center">$${\color{#aa0800}\textbf{Im a very anxious person.}}$$
-<p align="center">$${\color{#000000}\textbf{Thats all, Thank you for read.}}$$
+<p align="center">$${\color{#000000}\textbf{Thats all, Thank you for reading.}}$$
+
+
+</div>
+
+</details>
+
+</div>
 
 
 
