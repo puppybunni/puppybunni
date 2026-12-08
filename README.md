@@ -42,6 +42,45 @@
 
 </div>
 
+<div align="center">
+<img width="600"  alt="tumblr_a9218aca166ba9062dfd6f8d860e40f2_35659bd4_640" src="https://github.com/user-attachments/assets/37b03a91-bbda-49e2-83d9-a133ffc2ccbe" />
+
+
+<p align="center"><img width="500"  alt="tumblr_110173d51982539e5295579353b39818_95c33900_400" src="https://github.com/user-attachments/assets/33118e0a-5eb0-4a42-b3f5-56a1d9e7739e" />
+
+<div align="center">
+<img width="600"  alt="tumblr_a9218aca166ba9062dfd6f8d860e40f2_35659bd4_640" src="https://github.com/user-attachments/assets/37b03a91-bbda-49e2-83d9-a133ffc2ccbe" />
+
+</div>
+
+<div align="center">
+
+<details>
+<summary><i><b>FunFacts</b></i></summary>
+
+<div align="center">
+
+<br>
+
+<p align="center">$${\color{#000000}\textbf{Im a very bad at cooking.}}$$
+<p align="center">$${\color{#aa0800}\textbf{I love to draw/paint some things !}}$$
+<p align="center">$${\color{#000000}\textbf{i love to listen to some music}}$$
+<p align="center">$${\color{#aa0800}\textbf{Im a filipino}}$$
+
+
+
+</div>
+
+</details>
+
+</div>
+
+<p align="center"><img width="900" alt="tumblr_586dd6ff8db174bba5676f33d2680e37_ea029140_2048" src="https://github.com/user-attachments/assets/0979dec2-910d-46b9-b61c-07f3b1ce5ccf" />
+
+
+
+
+
 
 
 
