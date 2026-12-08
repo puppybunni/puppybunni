@@ -16,4 +16,29 @@
 
 <p align="center"><img width="600"" alt="tumblr_a9218aca166ba9062dfd6f8d860e40f2_35659bd4_640" src="https://github.com/user-attachments/assets/3a2068b7-7a3a-46e8-b6ea-41aeee07bee1" />
 
+</div>
+
+<div align="center">
+
+<details>
+<summary><i><b>B4yint</b></i></summary>
+
+<div align="center">
+
+<br>
+
+<p align="center">$${\color{#000000}\textbf{Im mostly offtab/afk so PLEASE w2i.}}$$
+<p align="center">$${\color{#aa0800}\textbf{I do not check global chat}}$$
+<p align="center">$${\color{#000000}\textbf{I might slow/late responds please bare with it i might be busy.}}$$
+<p align="center">$${\color{#aa0800}\textbf{do not think that i dont like talking or anything offensive to you}}$$
+<p align="center">$${\color{#000000}\textbf{interact with extra care/iwec thank you}}$$
+<p align="center">$${\color{#aa0800}\textbf{Im a very anxious person.}}$$
+<p align="center">$${\color{#000000}\textbf{Thats all, Thank you for read.}}$$
+
+
+
+
+
+
+
 
