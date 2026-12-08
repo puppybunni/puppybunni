@@ -12,5 +12,5 @@
 
 <br>
 
-<p align="center">$${\color{#000000}\textbf{He}}{\color{#FFD299}\textbf{ }}{\color{#aa0800}\textbf{They}}$$
-
+<p align="center">$${\color{#000000}\textbf{He}}{\color{#FFD299}\textbf{ }}{\color{#aa0800}\textbf{They}}{\color{#000000}\textbf{ }}
+{\color{#000000}\textbf{It}
