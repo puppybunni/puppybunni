@@ -48,12 +48,6 @@
 
 <p align="center"><img width="500"  alt="tumblr_110173d51982539e5295579353b39818_95c33900_400" src="https://github.com/user-attachments/assets/33118e0a-5eb0-4a42-b3f5-56a1d9e7739e" />
 
-<P align="center"><img width="400"  alt="tumblr_73e7d51c38b7096abc8bf5723354d573_348ae811_400" src="https://github.com/user-attachments/assets/1684ac00-4047-43a2-9240-6192f11639df" />
-
-
-<p align="center"><img width="400" alt="tumblr_6e503625b148405a853f8ad3779729ec_c4d86b6b_400" src="https://github.com/user-attachments/assets/922745ad-cd6a-4127-97e1-9bd4d6b121cd" />
-
-
 
 <div align="center">
 <img width="600"  alt="tumblr_a9218aca166ba9062dfd6f8d860e40f2_35659bd4_640" src="https://github.com/user-attachments/assets/37b03a91-bbda-49e2-83d9-a133ffc2ccbe" />
