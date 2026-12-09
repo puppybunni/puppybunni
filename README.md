@@ -12,8 +12,8 @@
 
 <br>
 
-<p align="center">$${\color{#000000}\textbf{He}}{\color{#FFD299}\textbf{ }}{\color{#aa0800}\textbf{They}}{\color{#FFD299}\textbf{ }}{\color{#000000}\textbf{It}}$$
-
+<p align="center">$${\color{#000000}\textbf{He}}{\color{#FFD299}\textbf{ }}{\color{#aa0800}\textbf{They}}{\color{#FFD299}\textbf{ }}{\color{#000000}\textbf{It}}$$ >
+  
 [*ata*](https://7n7tror.atabook.org/)
   
 <p align="center"><img width="600"" alt="tumblr_a9218aca166ba9062dfd6f8d860e40f2_35659bd4_640" src="https://github.com/user-attachments/assets/3a2068b7-7a3a-46e8-b6ea-41aeee07bee1" />
