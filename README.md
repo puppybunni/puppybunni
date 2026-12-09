@@ -12,7 +12,7 @@
 
 <br>
 
-<p align="center">$${\color{#000000}\textbf{He}}{\color{#FFD299}\textbf{ }}{\color{#aa0800}\textbf{They}}{\color{#FFD299}\textbf{ }}{\color{#000000}\textbf{It}}$$ >
+<p align="center">$${\color{#000000}\textbf{He}}{\color{#FFD299}\textbf{ }}{\color{#aa0800}\textbf{They}}{\color{#FFD299}\textbf{ }}{\color{#000000}\textbf{It}}$$
   
 [*ata*](https://7n7tror.atabook.org/)
   
