@@ -62,7 +62,7 @@
 
 <br>
 
-<p align="center">$${\color{#000000}\textbf{Im a very bad at cooking.}}$$
+<p align="center">$${\color{#000000}\textbf{Im very terrible bad at cooking.}}$$
 <p align="center">$${\color{#aa0800}\textbf{I love to draw/paint some things !}}$$
 <p align="center">$${\color{#000000}\textbf{i love to listen to some music}}$$
 <p align="center">$${\color{#aa0800}\textbf{Im a filipino}}$$
